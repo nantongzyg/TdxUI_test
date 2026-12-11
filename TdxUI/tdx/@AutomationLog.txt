@@ -1,0 +1,6 @@
+2026-10-28 16:54:17.162 UItest.py[24] acc -> Find Control Timeout: {AutomationId: '1001', ControlType: EditControl}
+2026-10-28 16:55:39.767 UItest.py[24] acc -> Find Control Timeout: {AutomationId: '1001', ControlType: EditControl}
+2026-10-28 16:58:35.905 UItest.py[24] acc -> Find Control Timeout: {AutomationId: '1001', ControlType: EditControl}
+2026-10-28 16:59:05.333 UItest.py[24] acc -> Find Control Timeout: {AutomationId: '1001', ControlType: EditControl}
+2026-10-28 17:09:14.322 UItest.py[27] acc -> Find Control Timeout: {AutomationId: '1001', ControlType: EditControl}
+2026-10-28 17:30:01.487 UItest.py[25] acc -> Find Control Timeout: {AutomationId: '3201', ControlType: EditControl}

@@ -1,0 +1,511 @@
+2023-11-21 15:58:53.680 fun_UI_Public.py[208] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2023-11-21 16:10:08.812 fun_UI_Public.py[144] tdx_buysell -> Find Control Timeout: {AutomationId: '1005', ControlType: PaneControl}
+2023-11-21 16:16:02.646 fun_UI_Public.py[144] tdx_buysell -> Find Control Timeout: {AutomationId: '1005', ControlType: PaneControl}
+2023-11-21 16:28:26.433 fun_UI_Public.py[144] tdx_buysell -> Find Control Timeout: {AutomationId: '1005', ControlType: PaneControl}
+2023-12-01 14:08:11.544 fun_UI_Public.py[144] tdx_buysell -> Find Control Timeout: {AutomationId: '1005', ControlType: PaneControl}
+2023-12-04 13:55:49.333 fun_UI_Public.py[210] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2023-12-04 15:00:47.514 fun_UI_Public.py[144] tdx_buysell -> Find Control Timeout: {AutomationId: '1005', ControlType: PaneControl}
+2023-12-07 01:07:56.105 fun_UI_Public.py[224] tdx_buysell -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-12-07 16:38:32.421 fun_UI_Public.py[215] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2024-01-03 09:53:37.578 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 09:57:51.420 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 09:59:35.938 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 10:47:19.153 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 10:49:07.226 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 10:50:01.571 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 11:05:27.804 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 13:42:08.979 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 13:42:57.198 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-03 23:43:00.506 fun_UI_Public.py[216] tdx_buysell -> 2024-01-04 00:53:14.659 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 00:54:09.497 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 12:13:00.941 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-04 12:13:56.864 fun_UI_Public.py[216] tdx_buysell -> 2024-01-04 12:14:54.302 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 12:15:49.522 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 13:13:01.056 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 13:13:54.129 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 15:14:43.517 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 15:15:36.527 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 15:53:25.589 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 15:54:18.513 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 16:12:24.274 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 17:36:51.868 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 17:37:44.644 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 18:15:44.782 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 18:16:37.502 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-04 20:42:36.715 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-04 20:43:29.545 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-05 09:34:27.843 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-05 09:35:20.947 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-05 12:30:20.543 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-05 12:31:13.419 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-05 19:09:30.342 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-05 19:10:23.109 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-08 09:28:59.160 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-08 09:29:56.098 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-08 11:10:28.678 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-08 11:11:24.148 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-08 18:37:24.989 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-08 18:38:20.131 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-09 09:24:52.354 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-10 09:42:47.915 fun_UI_Public.py[216] tdx_buysell -> 2024-01-10 09:45:52.350 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-10 09:46:47.444 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-10 10:39:18.010 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-10 10:40:11.759 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-10 10:52:03.646 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-10 10:52:57.225 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-10 15:06:55.582 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-10 16:20:14.731 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-10 16:29:20.329 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 01:09:09.516 fun_UI_Public.py[226] tdx_buysell -> 2024-01-11 01:43:15.517 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-11 01:44:11.237 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-11 09:40:28.894 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 09:44:44.675 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 09:58:24.725 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 10:29:16.907 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 10:45:36.143 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 11:08:35.879 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 12:24:16.769 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 12:49:15.614 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:04:30.549 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:09:35.799 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:30:27.257 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:31:20.242 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:36:02.788 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:39:33.958 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 13:45:32.865 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 14:07:38.592 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 14:16:14.690 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 14:45:30.785 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 14:51:13.707 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 15:24:51.927 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 15:38:04.083 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-11 16:12:59.581 fun_UI_Public.py[216] tdx_buysell -> 2024-01-11 16:27:17.395 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-11 16:28:10.443 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-12 09:21:54.961 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-12 10:24:21.423 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-12 11:35:44.099 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-12 12:07:20.477 fun_UI_Public.py[216] tdx_buysell -> 2024-01-12 12:45:26.893 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-12 12:46:20.770 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-15 09:53:07.003 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:15:32.752 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:26:45.456 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:49:39.974 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:52:32.175 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:56:30.362 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:58:21.646 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 10:59:16.163 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 11:01:07.050 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-15 11:14:24.522 fun_UI_Public.py[216] tdx_buysell -> 2024-01-15 11:33:38.878 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-15 11:34:31.800 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-26 14:20:58.007 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-26 14:24:24.099 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-26 14:32:40.705 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-26 14:36:00.506 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-26 14:52:34.905 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-26 15:43:00.030 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-27 01:01:10.938 fun_UI_Public.py[216] tdx_buysell -> 2024-01-27 01:24:56.475 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-27 01:25:52.299 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-29 10:10:25.422 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 11:36:37.017 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 12:26:25.820 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 12:45:53.019 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 13:03:38.235 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 13:25:43.051 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 15:01:07.879 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 15:53:48.834 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-29 15:58:02.363 fun_UI_Public.py[216] tdx_buysell -> 2024-01-29 16:16:28.082 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-29 16:17:22.958 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-29 20:12:32.933 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-29 20:13:25.724 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-30 10:08:40.797 fun_UI_Public.py[216] tdx_buysell -> 2024-01-30 11:04:15.127 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-30 11:05:08.372 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-30 13:29:36.450 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-01-30 14:07:39.013 fun_UI_Public.py[216] tdx_buysell -> 2024-01-30 14:30:10.703 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-30 14:31:06.048 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-01-30 16:44:18.638 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-01-30 16:45:11.733 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-05 10:16:30.291 fun_UI_Public.py[216] tdx_buysell -> 2024-02-05 12:16:18.432 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-05 12:17:11.011 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-05 13:54:04.248 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-05 13:54:57.764 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-05 14:10:35.355 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-05 14:11:29.007 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-06 01:09:33.927 fun_UI_Public.py[226] tdx_buysell -> 2024-02-06 01:51:50.567 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-06 01:52:46.022 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-06 09:28:55.904 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 09:40:34.718 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 09:49:45.966 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 09:57:22.774 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 10:02:59.227 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 10:17:04.708 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 10:18:40.585 fun_UI_Public.py[216] tdx_buysell -> 2024-02-06 11:12:02.589 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 11:14:42.976 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 11:15:31.055 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 11:22:15.478 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 11:24:45.709 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 11:28:11.081 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 11:37:01.572 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 12:34:54.492 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-06 12:40:57.025 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 12:49:16.522 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:03:46.114 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:10:04.567 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:11:52.694 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:13:34.274 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:21:40.773 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:30:40.055 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:51:55.726 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:52:50.727 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:55:39.286 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 13:56:34.725 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:00:59.973 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:01:55.459 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:03:47.024 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:05:28.769 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:14:59.193 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:16:53.852 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:23:16.042 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:26:04.727 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:30:27.569 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:38:21.134 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:44:45.369 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:50:24.316 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 14:58:04.006 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 15:02:44.523 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 15:33:21.226 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 15:34:18.649 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 15:45:19.758 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-06 15:48:51.116 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-06 16:16:33.756 fun_UI_Public.py[216] tdx_buysell -> 2024-02-06 17:02:05.443 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 01:00:37.661 fun_UI_Public.py[216] tdx_buysell -> 2024-02-07 01:40:40.237 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-07 01:41:36.347 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-07 09:26:34.898 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 09:28:34.603 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 09:31:49.225 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 09:55:58.237 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 10:06:54.411 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 10:37:56.224 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 10:49:40.943 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-07 10:51:38.736 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 11:23:31.725 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 11:25:35.618 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 11:34:07.349 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 11:48:25.034 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 12:16:55.804 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 12:19:55.910 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 12:39:02.096 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 12:45:11.677 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:22:56.047 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:33:46.985 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:44:23.956 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:45:21.879 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:47:32.366 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:48:29.267 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 13:50:40.301 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:02:13.818 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:09:51.958 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:12:48.431 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:15:31.241 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:16:33.477 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-07 14:17:36.947 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-07 14:18:37.789 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:19:35.833 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 14:21:32.007 fun_UI_Public.py[216] tdx_buysell -> 2024-02-07 14:22:31.790 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-07 14:23:29.635 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-07 15:32:48.182 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 15:39:38.167 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 15:46:53.713 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 15:54:50.233 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 16:17:55.308 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-07 16:51:50.959 fun_UI_Public.py[216] tdx_buysell -> 2024-02-07 16:58:50.572 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-07 16:59:46.042 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-19 10:00:04.963 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-19 10:02:07.575 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-19 10:36:16.352 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-19 10:39:04.584 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-19 10:42:41.168 fun_UI_Public.py[216] tdx_buysell -> 2024-02-19 10:43:40.006 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-19 10:44:37.335 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-20 09:36:53.773 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-20 09:37:49.485 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-20 10:00:59.001 fun_UI_Public.py[1015] tdx_banktrsec -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-20 10:01:55.746 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-20 10:03:50.655 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-20 10:04:47.859 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-20 10:31:34.909 fun_UI_Public.py[1013] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-20 10:32:32.326 fun_UI_Public.py[1013] tdx_banktrsec -> 2024-02-20 10:54:06.764 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-02-20 10:55:04.062 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-02-20 10:57:41.075 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-02-20 15:07:35.372 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-20 15:33:02.355 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-20 15:47:08.274 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-20 15:54:35.123 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-20 16:43:15.009 fun_UI_Public.py[216] tdx_buysell -> 2024-02-21 01:19:50.522 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 01:42:34.825 fun_UI_Public.py[216] tdx_buysell -> 2024-02-21 09:31:30.975 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 11:34:12.020 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 11:39:37.817 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 13:05:50.115 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 14:10:32.815 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-21 14:22:16.116 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 14:59:22.896 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-21 15:07:00.957 fun_UI_Public.py[216] tdx_buysell -> 2024-02-21 16:27:11.361 fun_UI_Public.py[216] tdx_buysell -> 2024-02-22 09:43:25.236 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 09:57:20.389 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 10:09:58.526 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 10:17:10.390 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 10:35:40.138 fun_UI_Public.py[216] tdx_buysell -> 2024-02-22 14:07:29.104 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 14:19:28.036 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 14:21:21.898 fun_UI_Public.py[216] tdx_buysell -> 2024-02-22 15:46:16.561 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-22 15:47:17.828 fun_UI_Public.py[216] tdx_buysell -> 2024-02-23 09:11:41.323 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-23 09:30:39.133 fun_UI_Public.py[216] tdx_buysell -> 2024-02-23 10:59:28.812 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-23 11:01:27.455 fun_UI_Public.py[216] tdx_buysell -> 2024-02-23 13:33:37.818 fun_UI_Public.py[216] tdx_buysell -> 2024-02-23 14:18:11.275 fun_UI_Public.py[216] tdx_buysell -> 2024-02-23 14:40:00.063 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-23 14:47:31.562 fun_UI_Public.py[216] tdx_buysell -> 2024-02-23 19:17:34.051 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-23 21:42:45.876 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-23 22:47:18.130 fun_UI_Public.py[216] tdx_buysell -> 2024-02-26 09:19:54.471 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 09:26:31.332 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 11:10:25.021 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 11:16:37.640 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 11:27:33.501 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 11:29:35.035 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 11:59:10.941 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 12:16:18.604 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 12:41:09.679 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 13:06:26.135 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 13:20:58.242 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 13:24:48.474 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 13:27:37.931 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 13:35:07.926 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 14:12:49.197 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 14:13:43.332 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 14:30:42.738 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 14:34:32.220 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 14:39:13.376 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 14:50:02.923 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-26 16:21:35.142 fun_UI_Public.py[216] tdx_buysell -> 2024-02-26 20:01:38.875 fun_UI_Public.py[1040] tdx_trorder -> 2024-02-28 14:51:49.745 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 14:53:31.429 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 14:55:07.290 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 14:56:01.744 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:13:28.612 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:15:16.645 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:18:36.080 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:23:38.017 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:30:19.863 fun_UI_Public.py[226] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-02-28 15:36:22.788 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:38:05.080 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:42:06.696 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:43:01.300 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:45:33.976 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 15:50:34.725 fun_UI_Public.py[216] tdx_buysell -> 2024-02-28 16:08:10.422 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 16:12:19.786 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-28 16:52:49.631 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 01:08:59.586 fun_UI_Public.py[226] tdx_buysell -> 2024-02-29 09:37:45.736 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 09:40:34.989 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 09:46:51.707 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 09:51:25.082 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 09:59:22.814 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:24:41.910 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:29:14.221 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:31:25.427 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:35:12.456 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:52:14.864 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:54:19.470 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 10:56:23.504 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:05:16.849 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:09:32.425 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:16:53.583 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:18:52.517 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:25:31.502 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:27:28.208 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:36:44.268 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:45:24.080 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:48:11.584 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:50:12.565 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:55:21.566 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 11:56:19.802 fun_UI_Public.py[216] tdx_buysell -> 2024-02-29 12:16:59.907 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 12:25:19.279 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 12:27:01.015 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 12:33:44.986 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 12:37:08.673 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 12:38:56.816 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 12:57:34.705 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:05:27.951 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:09:53.153 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:13:19.813 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:21:02.231 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:27:57.829 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:45:29.390 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:51:24.671 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 13:57:40.610 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:01:57.782 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:21:03.939 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:26:29.954 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:29:06.973 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:30:53.499 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:31:49.063 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:33:36.346 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:37:08.734 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:39:14.987 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:40:11.066 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:44:34.143 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:46:20.951 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:48:57.173 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:52:30.829 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 14:58:34.597 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 15:26:23.329 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 15:32:03.936 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 15:34:01.094 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 15:40:36.268 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-02-29 15:45:06.738 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-01 01:08:54.758 fun_UI_Public.py[226] tdx_buysell -> 2024-03-01 10:01:19.207 fun_UI_Public.py[216] tdx_buysell -> 2024-03-04 09:41:11.053 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-04 09:45:13.692 fun_UI_Public.py[216] tdx_buysell -> 2024-03-05 10:41:03.714 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 10:47:58.913 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 10:52:57.990 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:01:25.727 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:03:57.129 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:06:46.945 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:13:47.394 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:29:15.459 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:32:43.260 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:40:41.693 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:41:33.554 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:44:08.910 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:51:59.041 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 11:59:22.851 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 12:05:26.524 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 12:14:36.177 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 12:28:35.524 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 12:34:31.862 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 12:47:24.197 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:12:18.696 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:17:28.745 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:20:09.336 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:31:21.539 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:54:45.696 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:56:41.098 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 13:58:30.101 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 14:12:17.618 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 14:23:58.213 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 14:39:38.839 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 15:13:33.633 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 15:39:21.214 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 15:45:09.605 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 15:46:55.725 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-05 16:22:49.818 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 01:09:20.033 fun_UI_Public.py[226] tdx_buysell -> 2024-03-06 01:34:01.570 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-06 09:27:02.063 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 09:40:39.468 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 09:44:52.740 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 10:06:30.688 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 11:52:19.985 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 12:01:05.878 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 12:09:15.969 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 12:16:22.145 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 12:31:22.615 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 12:35:35.879 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 13:03:10.147 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 13:20:02.566 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 13:43:43.301 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-06 13:58:47.805 fun_UI_Public.py[216] tdx_buysell -> 2024-03-07 15:34:49.742 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-07 15:55:54.038 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-07 16:00:58.521 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-07 16:29:38.435 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-07 16:32:05.603 fun_UI_Public.py[216] tdx_buysell -> 2024-03-08 01:44:51.529 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-08 09:22:50.514 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 10:12:18.763 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 10:14:38.416 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 10:28:12.137 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 10:46:22.445 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 10:54:31.740 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 11:01:55.980 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 11:19:59.820 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 12:05:11.451 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 12:31:26.005 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 12:35:17.839 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 14:00:31.292 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 14:19:32.587 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 14:37:21.228 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 14:39:13.291 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 14:54:36.664 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 14:55:28.196 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:01:13.134 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:02:04.541 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:19:19.244 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:22:25.561 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:23:19.508 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:28:39.758 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:33:50.836 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:49:29.584 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-08 15:56:41.305 fun_UI_Public.py[216] tdx_buysell -> 2024-03-08 15:58:38.146 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-11 10:37:53.628 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-11 11:15:33.035 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-11 11:18:25.579 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-11 11:30:25.975 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-11 12:05:26.722 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-11 12:30:27.069 fun_UI_Public.py[216] tdx_buysell -> 2024-03-11 12:33:13.409 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-11 13:14:08.509 fun_UI_Public.py[216] tdx_buysell -> 2024-03-11 14:35:27.789 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-11 17:31:20.526 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-12 09:19:57.715 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-12 09:36:15.787 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-13 09:40:42.021 fun_UI_Public.py[1040] tdx_trorder -> 2024-03-21 18:33:04.275 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-03-22 01:08:42.196 fun_UI_Public.py[226] tdx_buysell -> 2024-03-22 01:35:44.856 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-03-22 01:36:41.951 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-03-22 01:37:38.898 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-03-22 01:38:32.602 fun_UI_Public.py[956] tdx_newstock -> 2024-03-22 17:23:10.513 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-03-22 17:24:04.873 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-03-22 17:25:01.883 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-03-22 17:25:55.416 fun_UI_Public.py[956] tdx_newstock -> 2024-03-22 18:32:29.960 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-03-22 18:42:20.083 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-03-22 19:34:44.259 fun_UI_Public.py[222] tdx_buysell -> 2024-03-23 00:54:28.732 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-03-23 00:55:25.905 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-03-23 00:56:21.931 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-03-23 00:57:15.588 fun_UI_Public.py[956] tdx_newstock -> 2024-03-25 15:54:02.591 fun_UI_Public.py[216] tdx_buysell -> 2024-03-25 15:55:01.171 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-03-25 15:55:57.681 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-03-25 15:56:54.260 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-03-25 15:57:47.355 fun_UI_Public.py[956] tdx_newstock -> 2024-03-25 22:13:42.042 fun_UI_Public.py[216] tdx_buysell -> 2024-03-25 22:21:11.400 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-03-25 22:22:05.745 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-03-25 22:23:02.340 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-03-25 22:23:55.388 fun_UI_Public.py[956] tdx_newstock -> 2024-03-27 12:04:19.594 fun_UI_Public.py[1040] tdx_trorder -> 2024-04-02 15:32:40.105 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-02 23:27:19.722 fun_UI_Public.py[216] tdx_buysell -> 2024-04-03 17:13:08.559 fun_UI_Public.py[216] tdx_buysell -> 2024-04-08 09:45:58.626 fun_UI_Public.py[216] tdx_buysell -> 2024-04-11 10:38:14.356 fun_UI_Public.py[222] tdx_buysell -> 2024-04-11 17:55:07.986 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-11 17:56:50.144 fun_UI_Public.py[216] tdx_buysell -> 2024-04-11 17:58:54.099 fun_UI_Public.py[1040] tdx_trorder -> 2024-04-12 09:50:13.504 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-04-12 11:24:12.532 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-12 13:39:46.062 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-12 13:42:25.813 fun_UI_Public.py[216] tdx_buysell -> 2024-04-15 10:08:29.984 fun_UI_Public.py[222] tdx_buysell -> 2024-04-15 17:36:44.311 fun_UI_Public.py[1040] tdx_trorder -> Find Control Timeout(10s): {Name: 'txt文件 (*.txt)', ControlType: ListItemControl}
+2024-04-15 17:37:48.312 fun_UI_Public.py[1040] tdx_trorder -> 2024-04-15 20:40:50.821 fun_UI_Public.py[1040] tdx_trorder -> 2024-04-17 09:35:31.506 fun_UI_Public.py[222] tdx_buysell -> 2024-04-17 13:20:11.407 fun_UI_Public.py[222] tdx_buysell -> 2024-04-22 10:12:26.660 fun_UI_Public.py[222] tdx_buysell -> 2024-04-23 14:21:24.596 fun_UI_Public.py[1040] tdx_trorder -> 2024-04-24 16:06:41.935 fun_UI_Public.py[216] tdx_buysell -> 2024-04-24 17:21:39.048 fun_UI_Public.py[216] tdx_buysell -> 2024-04-24 17:23:47.729 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:24:39.386 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:25:30.959 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:26:29.382 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:27:22.226 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:28:14.993 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:29:06.197 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:29:59.151 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:30:51.989 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:31:49.522 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:32:41.491 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:33:38.602 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:34:30.306 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:35:27.191 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:36:19.942 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:37:11.677 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:38:07.444 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:38:59.289 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:39:51.118 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:40:42.894 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:41:39.551 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:42:32.755 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:43:25.803 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:44:22.054 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:45:13.882 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:46:18.643 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:47:11.770 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:48:04.959 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:48:58.069 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:49:51.133 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:50:44.362 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:51:37.551 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:52:30.818 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:53:22.257 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:54:15.415 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:55:08.541 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:56:12.442 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:57:04.850 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:57:57.351 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:58:49.759 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 17:59:42.135 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:00:34.022 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:01:25.928 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:02:17.757 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:03:17.993 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:04:11.072 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:05:02.917 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:06:01.990 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:06:52.147 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:07:43.914 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:08:35.883 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:09:31.478 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:10:23.479 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:11:22.786 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:12:33.428 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:13:32.992 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:14:24.946 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:15:16.791 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:16:08.707 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:17:00.427 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:17:56.475 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:18:52.210 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:19:46.195 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:20:38.040 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:21:29.816 fun_UI_Public.py[216] tdx_buysell -> Find Control Timeout(10s): {Name: '是', ControlType: ButtonControl}
+2024-04-24 18:22:21.677 fun_UI_Public.py[216] tdx_buysell -> 2024-05-09 09:35:34.375 fun_UI_Public.py[222] tdx_buysell -> 2024-05-10 09:31:08.597 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-10 09:50:04.396 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-10 16:44:28.177 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-10 20:31:33.044 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-13 12:41:02.758 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-13 17:23:10.989 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-13 18:14:39.053 fun_UI_Public.py[1040] tdx_trorder -> 2024-05-16 01:31:08.803 fun_UI_Public.py[226] tdx_buysell -> 2024-05-16 01:56:28.524 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-16 01:57:24.447 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-05-16 01:58:21.479 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-16 01:59:14.277 fun_UI_Public.py[956] tdx_newstock -> 2024-05-16 18:33:29.421 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-05-16 18:35:04.579 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-16 18:35:56.658 fun_UI_Public.py[956] tdx_newstock -> 2024-05-17 13:26:28.683 fun_UI_Public.py[216] tdx_buysell -> 2024-05-17 16:35:58.976 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-17 16:36:53.212 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-05-17 16:37:50.385 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-17 16:38:44.340 fun_UI_Public.py[956] tdx_newstock -> 2024-05-20 16:16:05.517 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-20 16:16:59.261 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-05-20 16:17:53.919 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-20 16:18:47.248 fun_UI_Public.py[956] tdx_newstock -> 2024-05-21 17:13:25.064 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-21 17:14:21.050 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-05-21 17:15:17.176 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-21 17:16:10.162 fun_UI_Public.py[956] tdx_newstock -> 2024-05-22 09:24:37.856 fun_UI_Public.py[1018] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-22 09:25:34.279 fun_UI_Public.py[1018] tdx_banktrsec -> 2024-05-22 09:26:31.983 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-22 09:27:23.016 fun_UI_Public.py[956] tdx_newstock -> 2024-05-22 09:43:13.035 fun_UI_Public.py[222] tdx_buysell -> 2024-05-22 09:58:38.295 fun_UI_Public.py[1026] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-22 09:59:33.593 fun_UI_Public.py[1026] tdx_banktrsec -> 2024-05-22 10:01:49.667 fun_UI_Public.py[1027] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-22 10:02:43.950 fun_UI_Public.py[1027] tdx_banktrsec -> 2024-05-22 16:10:59.024 fun_UI_Public.py[216] tdx_buysell -> 2024-05-23 12:58:29.111 fun_UI_Public.py[1031] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-23 12:59:27.175 fun_UI_Public.py[1031] tdx_banktrsec -> 2024-05-23 13:00:23.973 fun_UI_Public.py[962] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-05-23 13:01:17.499 fun_UI_Public.py[962] tdx_newstock -> 2024-05-23 14:19:49.636 fun_UI_Public.py[969] tdx_newstock -> Find Control Timeout(10s): {Name: '确定', ControlType: ButtonControl}
+2024-05-23 14:20:43.090 fun_UI_Public.py[962] tdx_newstock -> 2024-05-23 14:26:27.949 fun_UI_Public.py[1031] tdx_banktrsec -> 2024-05-23 14:28:35.665 fun_UI_Public.py[1023] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-23 14:29:31.197 fun_UI_Public.py[1023] tdx_banktrsec -> 2024-05-23 14:30:45.215 fun_UI_Public.py[1023] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-23 14:31:41.169 fun_UI_Public.py[1023] tdx_banktrsec -> 2024-05-23 17:22:01.739 fun_UI_Public.py[1023] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-23 17:22:56.880 fun_UI_Public.py[1023] tdx_banktrsec -> 2024-05-23 18:09:27.975 fun_UI_Public.py[1023] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-23 18:10:23.203 fun_UI_Public.py[1023] tdx_banktrsec -> 2024-05-24 09:09:12.556 fun_UI_Public.py[1023] tdx_banktrsec -> Find Control Timeout(10s): {Name: '选择币种', ControlType: ButtonControl}
+2024-05-24 09:10:08.151 fun_UI_Public.py[1023] tdx_banktrsec -> 2024-05-24 09:19:25.027 fun_UI_Public.py[1023] tdx_banktrsec -> 2024-05-27 14:44:32.598 fun_UI_Public.py[1045] tdx_trorder -> Find Control Timeout(10s): {Name: 'txt文件 (*.txt)', ControlType: ListItemControl}
+2024-05-27 14:45:36.083 fun_UI_Public.py[1045] tdx_trorder -> 2024-05-27 15:55:06.318 fun_UI_Public.py[1045] tdx_trorder -> 2024-06-04 01:54:41.127 fun_UI_Public.py[1045] tdx_trorder -> 2024-06-17 22:47:47.614 fun_UI_Public.py[1045] tdx_trorder -> 2024-06-21 01:55:48.365 fun_UI_Public.py[956] tdx_newstock -> 2024-06-21 22:31:26.540 fun_UI_Public.py[216] tdx_buysell -> 2024-06-22 01:02:47.660 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-22 01:03:41.724 fun_UI_Public.py[956] tdx_newstock -> 2024-06-24 21:32:34.811 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-24 21:33:27.421 fun_UI_Public.py[956] tdx_newstock -> 2024-06-25 16:22:32.513 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-25 16:23:26.327 fun_UI_Public.py[956] tdx_newstock -> 2024-06-25 17:33:09.432 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-25 17:34:02.120 fun_UI_Public.py[956] tdx_newstock -> 2024-06-25 17:35:27.599 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-25 17:36:22.163 fun_UI_Public.py[956] tdx_newstock -> 2024-06-25 17:38:15.618 fun_UI_Public.py[956] tdx_newstock -> 2024-06-25 17:44:00.743 fun_UI_Public.py[956] tdx_newstock -> 2024-06-26 00:53:42.642 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-26 00:54:35.018 fun_UI_Public.py[956] tdx_newstock -> 2024-06-26 09:32:56.401 fun_UI_Public.py[956] tdx_newstock -> Find Control Timeout(10s): {AutomationId: '5200', ControlType: PaneControl}
+2024-06-26 09:33:50.137 fun_UI_Public.py[956] tdx_newstock -> 2024-06-26 13:59:37.080 fun_UI_Public.py[222] tdx_buysell -> Find Control Timeout(10s): {Name: '确认', ControlType: ButtonControl}
+2024-06-26 14:30:13.175 fun_UI_Public.py[222] tdx_buysell -> 2026-10-22 09:43:27.303 fun_UI_Public.py[1287] tdx_banktrsec -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-22 09:45:03.676 fun_UI_Public.py[1287] tdx_banktrsec -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}

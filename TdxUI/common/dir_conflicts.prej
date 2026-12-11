@@ -1,0 +1,9 @@
+Trying to add new property 'svn:ignore'
+but the property already exists.
+<<<<<<< (local property value)
+json_data.json
+||||||| (incoming 'changed from' value)
+=======
+json_data.json
+json_datasr.json
+>>>>>>> (incoming 'changed to' value)

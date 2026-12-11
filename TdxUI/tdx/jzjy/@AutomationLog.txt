@@ -1,0 +1,568 @@
+2023-11-10 16:43:04.528 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-10 16:50:36.907 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-10 16:53:00.235 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-10 16:54:52.870 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-10 16:57:15.406 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-10 16:58:38.763 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-10 16:59:23.817 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-10 17:00:27.434 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-10 17:01:11.020 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-10 17:02:34.691 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-10 17:03:19.448 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-10 17:04:22.879 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-13 09:21:29.682 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-13 09:25:44.233 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-13 09:26:28.608 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-13 09:27:12.943 fun_UI_Public.py[1867] tdx_gs_sz -> Find Control Timeout: {Name: '深圳债券固收交易', ControlType: TreeItemControl}
+2023-11-13 09:28:53.986 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:30:22.884 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:31:11.924 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:32:29.607 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:33:38.524 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:35:10.146 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:36:59.297 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 09:37:48.460 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 10:34:52.426 fun_UI_Public.py[1413] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-13 10:36:20.059 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 10:36:59.696 fun_UI_Public.py[1413] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-13 10:38:25.934 fun_UI_Public.py[1876] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2023-11-13 14:49:22.445 fun_UI_Public.py[1904] tdx_gs_sz -> Find Control Timeout: {Name: '交易确认', ControlType: ButtonControl}
+2023-11-14 13:42:37.003 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-14 13:44:36.453 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-14 13:58:38.949 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-14 14:00:18.079 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-14 15:57:54.385 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 15:59:22.874 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 16:01:13.450 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 16:04:38.712 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 16:06:07.123 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 16:07:57.372 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:32:00.677 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:33:48.731 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:34:56.573 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:36:25.799 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:42:53.175 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:44:02.419 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:45:10.844 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-14 17:46:40.563 fun_UI_Public.py[2107] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2023-11-15 11:13:55.256 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:15:17.582 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:16:59.033 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:19:01.520 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:21:39.045 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 11:22:51.589 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 11:24:05.461 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 11:50:22.323 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:52:22.085 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:53:40.374 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:54:58.853 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:56:37.509 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 11:59:39.559 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 12:00:49.129 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 12:02:19.132 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 12:04:09.057 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 12:05:19.142 fun_UI_Public.py[2112] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 13:05:51.549 fun_UI_Public.py[1413] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-15 13:17:41.758 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 13:20:44.605 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 13:21:57.185 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 13:23:59.650 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 13:25:20.626 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 13:26:39.170 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 13:28:18.026 fun_UI_Public.py[1958] tdx_neworder_gs -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 15:12:00.710 fun_UI_Public.py[2115] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 15:16:06.393 fun_UI_Public.py[2115] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 15:17:18.792 fun_UI_Public.py[2115] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 15:18:51.524 fun_UI_Public.py[2115] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 15:20:03.872 fun_UI_Public.py[2115] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 15:21:16.498 fun_UI_Public.py[2115] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-15 16:44:39.299 fun_UI_Public.py[1622] tdx_bjsbuysell -> Find Control Timeout: {Name: '证券代码:', ControlType: EditControl}
+2023-11-15 16:45:31.451 fun_UI_Public.py[1622] tdx_bjsbuysell -> Find Control Timeout: {Name: '证券代码:', ControlType: EditControl}
+2023-11-15 16:46:43.800 fun_UI_Public.py[1622] tdx_bjsbuysell -> Find Control Timeout: {Name: '证券代码:', ControlType: EditControl}
+2023-11-15 17:33:01.860 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:34:04.759 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:35:27.653 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:36:30.413 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:38:13.750 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:39:16.655 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:40:39.888 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:42:23.217 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:43:26.424 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:44:49.673 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:46:32.657 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:47:35.687 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:48:58.792 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-15 17:50:33.601 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:51:28.462 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:52:43.702 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:54:18.355 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:55:12.848 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:56:27.771 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:58:02.603 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:58:57.299 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 17:59:52.170 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 18:01:07.213 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 18:02:42.155 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 18:03:37.099 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-15 18:04:52.188 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-16 10:22:19.272 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 10:24:00.631 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 10:25:02.634 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 10:26:24.043 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 10:28:05.709 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 10:29:07.475 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 10:31:31.667 fun_UI_Public.py[1574] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-16 14:29:26.565 fun_UI_Public.py[1413] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-16 14:31:37.235 fun_UI_Public.py[1413] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-16 14:47:07.577 fun_UI_Public.py[1413] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-16 14:49:33.083 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-16 14:50:26.033 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-16 14:51:38.959 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-16 14:53:11.801 fun_UI_Public.py[1631] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出数量:', ControlType: EditControl}
+2023-11-17 11:26:44.584 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:27:43.154 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:29:01.470 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:29:59.926 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:31:38.498 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:32:36.814 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:33:55.400 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:35:34.112 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:36:32.518 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:37:51.394 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:39:30.236 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:40:28.894 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:41:27.466 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:42:25.819 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:43:44.509 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:44:43.190 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:46:21.939 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:47:20.394 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:48:18.973 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:49:37.796 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:51:16.835 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 11:52:15.458 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:06:43.310 fun_UI_Public.py[1578] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-17 13:33:21.662 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:34:20.383 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:35:18.556 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:36:16.916 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:37:14.974 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:38:33.542 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:40:12.487 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:41:12.787 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:42:30.813 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 13:44:09.274 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 14:01:31.578 fun_UI_Public.py[1646] tdx_bjsbuysell -> Find Control Timeout: {Name: '下单', ControlType: ButtonControl}
+2023-11-17 14:18:10.006 fun_UI_Public.py[1652] tdx_bjsbuysell -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-17 16:48:55.065 fun_UI_Public.py[1578] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-17 16:50:22.788 fun_UI_Public.py[1578] tdx_neworder -> Find Control Timeout: {Name: '确  定', ControlType: ButtonControl}
+2023-11-17 17:32:09.383 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:34:04.249 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:35:08.286 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:36:32.759 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:37:57.826 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:39:02.980 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:40:47.331 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:42:10.886 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:43:14.831 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:44:18.757 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:45:23.603 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:46:48.095 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:48:02.548 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:49:06.112 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:50:09.682 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 17:51:13.822 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:00:32.312 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:01:36.568 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:02:40.350 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:03:43.715 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:04:47.153 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:05:50.621 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 18:06:54.364 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-17 19:35:07.911 fun_UI_Public.py[2234] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-17 19:36:18.647 fun_UI_Public.py[2234] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-17 19:37:29.195 fun_UI_Public.py[2234] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-17 19:38:40.060 fun_UI_Public.py[2234] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2023-11-20 09:36:33.878 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-20 09:37:36.015 fun_UI_Public.py[1576] tdx_neworder -> Find Control Timeout: {Name: '输 出', ControlType: ButtonControl}
+2023-11-21 17:29:51.777 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:31:17.925 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:32:23.834 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:33:30.158 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:35:16.347 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:36:22.432 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:37:28.738 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:38:55.337 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:43:38.048 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:45:04.415 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:46:10.362 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:47:57.019 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:49:03.142 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:50:09.659 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:51:35.668 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:52:46.849 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:54:39.115 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:55:50.641 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:57:03.535 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 17:58:16.496 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:00:21.664 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:02:14.711 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:03:59.676 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:05:31.670 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:06:43.039 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:08:36.255 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:09:48.879 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:11:22.379 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:12:34.837 fun_UI_Public.py[1135] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-11-21 18:27:04.173 fun_UI_Public.py[1453] clickbuysell -> Find Control Timeout: {AutomationId: '3016', ControlType: PaneControl}
+2023-11-27 13:36:58.471 fun_UI_Public.py[1687] tdx_bjsbuysell -> Find Control Timeout: {Name: '买入交易确认', ControlType: ButtonControl}
+2023-11-27 13:39:52.851 fun_UI_Public.py[1684] tdx_bjsbuysell -> Find Control Timeout: {Name: '卖出交易确认', ControlType: ButtonControl}
+2023-12-04 09:32:59.794 DataPrepare.py[727] select_ordertype_new -> Find Control Timeout: {Name: '对方最优价格', ControlType: ListItemControl}
+2023-12-04 17:34:20.615 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:35:30.489 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:37:00.757 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:38:27.841 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:39:47.309 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:41:25.590 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:42:25.965 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:43:45.593 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:44:43.337 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:46:02.744 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:47:31.069 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-04 17:48:50.799 fun_UI_Public.py[2063] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9874', ControlType: EditControl}
+2023-12-06 17:04:46.831 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:06:08.590 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:07:50.169 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:08:52.781 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:17:09.012 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:18:31.136 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:20:12.599 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:21:14.752 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:22:36.354 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:24:17.812 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:25:20.436 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:26:22.540 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:27:44.814 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:29:26.558 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:30:34.944 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:32:02.762 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:36:48.395 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:38:26.584 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:39:55.180 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:41:04.195 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:43:21.640 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:44:30.168 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:46:18.267 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:47:26.857 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:48:55.925 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:50:44.662 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:51:54.137 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2023-12-06 17:53:02.873 fun_UI_Public.py[1147] tdx_reverseorder -> Find Control Timeout: {Name: '关闭', ControlType: ButtonControl}
+2026-08-25 15:11:08.081 fun_UI_Public.py[2224] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-08-25 15:21:37.190 fun_UI_Public.py[2225] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-08-25 15:26:48.163 fun_UI_Public.py[2229] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-08-25 15:35:04.251 fun_UI_Public.py[2197] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-08-25 15:38:17.028 fun_UI_Public.py[2198] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-08-25 15:39:41.954 fun_UI_Public.py[2198] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-08-25 15:41:22.263 fun_UI_Public.py[2209] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12014', ControlType: EditControl}
+2026-08-25 15:47:19.543 fun_UI_Public.py[2210] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '12014', ControlType: EditControl}
+2026-08-25 17:11:17.875 fun_UI_Public.py[2124] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2010', ControlType: TextControl}
+2026-08-25 17:29:19.851 fun_UI_Public.py[2206] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-08-26 14:25:17.601 fun_UI_Public.py[2207] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-08-26 15:04:19.673 fun_UI_Public.py[2160] tdx_Classicbigbuysell -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-08-26 15:11:52.941 fun_UI_Public.py[2129] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-08-26 15:14:01.836 fun_UI_Public.py[2160] tdx_Classicbigbuysell -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-08-31 10:55:48.733 fun_UI_Public.py[2288] tdx_Classicbigbuysell -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-09-01 14:16:34.122 fun_UI_Public.py[2394] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-01 15:59:20.738 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:01:03.914 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:02:05.533 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:03:07.157 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:04:08.984 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:05:10.765 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:06:11.854 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:07:13.443 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:09:35.716 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:10:37.237 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:11:41.267 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:12:42.965 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:13:44.548 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:14:46.163 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:15:47.854 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:18:56.627 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:19:57.740 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:20:59.025 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:22:00.425 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:23:02.271 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:24:03.788 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:25:04.967 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:26:06.370 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:27:07.970 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:30:19.571 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 16:31:20.762 fun_UI_Public.py[2464] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-01 17:17:12.855 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:18:17.568 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:19:22.617 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:20:27.597 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:21:32.453 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:22:37.250 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:23:43.165 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:24:48.756 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:25:53.583 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:26:58.346 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:28:03.686 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:29:09.839 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:30:14.855 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:31:19.597 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:32:24.374 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:33:29.961 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:34:34.645 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:35:39.606 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:36:44.930 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:37:50.457 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:38:57.297 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:40:04.489 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:41:11.811 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-01 17:42:18.580 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-02 09:32:11.615 fun_UI_Public.py[2344] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-02 10:01:04.065 fun_UI_Public.py[2400] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 10:04:15.890 fun_UI_Public.py[2400] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 10:09:43.127 fun_UI_Public.py[2400] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 10:11:59.975 fun_UI_Public.py[2364] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 10:13:00.783 fun_UI_Public.py[2465] tdx_bigbuysell -> Find Control Timeout: {AutomationId: '9428', ControlType: ComboBoxControl}
+2026-09-02 10:14:02.485 fun_UI_Public.py[2467] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-02 10:15:04.239 fun_UI_Public.py[2467] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-02 10:58:49.334 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 11:01:02.265 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 11:08:50.250 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 11:11:04.492 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 11:15:16.786 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 11:16:27.960 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 11:21:34.500 fun_UI_Public.py[2758] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-02 11:22:46.321 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 11:23:58.185 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 11:25:01.170 fun_UI_Public.py[2758] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-02 11:52:34.884 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 11:53:46.128 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 11:59:02.950 fun_UI_Public.py[2691] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 12:00:14.349 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 12:01:25.823 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 12:02:38.346 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 12:03:49.408 fun_UI_Public.py[2655] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-02 13:19:23.971 fun_UI_Public.py[2693] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 13:22:34.129 fun_UI_Public.py[2693] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 13:25:42.084 fun_UI_Public.py[2760] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-02 14:17:46.673 fun_UI_Public.py[2693] tdx_Classicbigbuysell -> Find Control Timeout: {Name: '证券代码:', ControlType: EditControl}
+2026-09-02 14:21:05.884 fun_UI_Public.py[2694] tdx_Classicbigbuysell -> Find Control Timeout: {Name: '证券代码:', ControlType: EditControl}
+2026-09-02 14:27:23.780 fun_UI_Public.py[2731] tdx_Classicbigbuysell -> Find Control Timeout: {Name: '证券代码:', ControlType: EditControl}
+2026-09-02 14:57:00.206 fun_UI_Public.py[2739] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-09-02 15:41:45.269 fun_UI_Public.py[2728] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '7015', ControlType: ButtonControl}
+2026-09-03 14:50:20.520 fun_UI_Public.py[2806] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-09-03 16:11:55.102 fun_UI_Public.py[3595] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-09-03 16:12:57.432 fun_UI_Public.py[3266] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2065', ControlType: TextControl}
+2026-09-03 16:14:00.157 fun_UI_Public.py[3266] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2065', ControlType: TextControl}
+2026-09-03 17:07:40.774 fun_UI_Public.py[3228] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-09-03 17:10:55.527 fun_UI_Public.py[3236] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-09-03 17:11:49.619 fun_UI_Public.py[3259] tdx_gs_sh -> Find Control Timeout: {Name: '换股', ControlType: ListItemControl}
+2026-09-03 17:12:39.575 fun_UI_Public.py[3236] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-09-03 17:13:29.399 fun_UI_Public.py[3228] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-09-03 17:14:23.964 fun_UI_Public.py[3228] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-09-03 17:22:58.378 fun_UI_Public.py[3284] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-04 10:27:00.323 fun_UI_Public.py[3285] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-04 10:40:41.198 fun_UI_Public.py[3285] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-04 11:09:27.866 fun_UI_Public.py[3285] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-09-04 16:18:24.576 fun_UI_Public.py[3229] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-10-12 15:15:48.929 fun_UI_Public.py[3589] tdx_gs_sh -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-13 11:01:50.791 fun_UI_Public.py[3865] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 11:10:09.638 fun_UI_Public.py[3608] tdx_gs_sz -> Find Control Timeout: {Name: '查询', ControlType: ButtonControl}
+2026-10-13 11:11:01.349 fun_UI_Public.py[3608] tdx_gs_sz -> Find Control Timeout: {Name: '查询', ControlType: ButtonControl}
+2026-10-13 14:08:20.856 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 14:10:42.092 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 14:13:06.336 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 14:22:52.991 fun_UI_Public.py[3609] tdx_gs_sz -> Find Control Timeout: {Name: '查询', ControlType: TreeItemControl}
+2026-10-13 14:24:53.286 fun_UI_Public.py[3609] tdx_gs_sz -> Find Control Timeout: {Name: '查询', ControlType: TreeItemControl}
+2026-10-13 14:28:11.459 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 14:30:28.593 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 14:32:22.722 fun_UI_Public.py[3609] tdx_gs_sz -> Find Control Timeout: {Name: '查询', ControlType: TreeItemControl}
+2026-10-13 14:33:15.202 fun_UI_Public.py[3495] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-10-13 14:35:06.018 fun_UI_Public.py[3520] tdx_gs_sh -> Find Control Timeout: {Name: '回售', ControlType: ListItemControl}
+2026-10-13 14:48:33.547 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-13 14:49:48.995 fun_UI_Public.py[3876] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-14 14:01:53.639 fun_UI_Public.py[3527] tdx_gs_sh -> Find Control Timeout: {AutomationId: '12005', ControlType: PaneControl}
+2026-10-14 14:04:14.810 fun_UI_Public.py[3527] tdx_gs_sh -> Find Control Timeout: {AutomationId: '12005', ControlType: PaneControl}
+2026-10-14 14:07:19.985 fun_UI_Public.py[3530] tdx_gs_sh -> Find Control Timeout: {AutomationId: '12005', ControlType: PaneControl}
+2026-10-14 14:10:26.496 fun_UI_Public.py[3546] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-10-14 14:58:32.024 fun_UI_Public.py[3511] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-10-14 14:59:32.625 fun_UI_Public.py[3641] tdx_gs_sh -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-14 15:00:32.362 fun_UI_Public.py[3641] tdx_gs_sh -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-14 15:01:28.619 fun_UI_Public.py[3552] tdx_gs_sh -> Find Control Timeout: {AutomationId: '12007', ControlType: EditControl}
+2026-10-14 15:02:24.667 fun_UI_Public.py[3552] tdx_gs_sh -> Find Control Timeout: {AutomationId: '12007', ControlType: EditControl}
+2026-10-14 15:03:21.004 fun_UI_Public.py[3552] tdx_gs_sh -> Find Control Timeout: {AutomationId: '12007', ControlType: EditControl}
+2026-10-14 16:28:55.329 fun_UI_Public.py[3541] tdx_gs_sh -> Find Control Timeout: {Name: '卖报价', ControlType: TextControl}
+2026-10-14 16:33:15.619 fun_UI_Public.py[3690] tdx_gs_sh -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-14 16:34:19.158 fun_UI_Public.py[3690] tdx_gs_sh -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-14 16:35:21.827 fun_UI_Public.py[3690] tdx_gs_sh -> Find Control Timeout: {Name: '确认', ControlType: ButtonControl}
+2026-10-14 16:44:32.370 fun_UI_Public.py[3512] tdx_gs_sh -> Find Control Timeout: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-10-14 17:10:37.286 fun_UI_Public.py[3519] tdx_gs_sh -> Find Control Timeout: {Name: '询价行情', ControlType: TabItemControl}
+2026-10-15 13:58:06.613 fun_UI_Public.py[3590] tdx_gs_sh -> Find Control Timeout: {Name: '确定报价转发行情', ControlType: TabItemControl}
+2026-10-16 10:18:37.912 fun_UI_Public.py[3875] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9865', ControlType: EditControl}
+2026-10-16 10:19:37.708 fun_UI_Public.py[3875] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9865', ControlType: EditControl}
+2026-10-16 10:20:36.846 fun_UI_Public.py[3875] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9865', ControlType: EditControl}
+2026-10-16 10:21:35.805 fun_UI_Public.py[3875] tdx_gs_sz -> Find Control Timeout: {AutomationId: '9865', ControlType: EditControl}
+2026-10-16 10:41:21.762 fun_UI_Public.py[3846] tdx_gs_sz -> Find Control Timeout: {Name: '否', ControlType: ListItemControl}
+2026-10-16 13:07:00.424 fun_UI_Public.py[3793] tdx_gs_sz -> Find Control Timeout: {Name: '点击报价', ControlType: TreeItemControl}
+2026-10-21 11:02:18.005 fun_UI_Public.py[332] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2026-10-21 11:03:18.955 fun_UI_Public.py[332] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2026-10-21 17:11:54.471 fun_UI_Public.py[4142] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-21 17:14:08.654 fun_UI_Public.py[4142] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-21 17:15:20.056 fun_UI_Public.py[4142] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-21 17:16:31.138 fun_UI_Public.py[4142] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 11:27:52.273 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 11:29:06.778 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 11:30:24.984 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 11:31:38.489 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 11:33:30.471 fun_UI_Public.py[3710] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-10-22 11:35:24.431 fun_UI_Public.py[3710] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-10-22 11:36:17.014 fun_UI_Public.py[3898] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-10-22 11:37:09.781 fun_UI_Public.py[3898] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-10-22 11:38:02.805 fun_UI_Public.py[3898] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-10-22 12:13:35.128 fun_UI_Public.py[2993] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-10-22 12:23:46.727 fun_UI_Public.py[3065] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-10-22 12:29:11.165 fun_UI_Public.py[3065] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-10-22 12:42:41.476 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 12:43:56.223 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 12:45:14.649 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 12:46:28.758 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 12:47:27.619 fun_UI_Public.py[3710] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-10-22 12:49:22.380 fun_UI_Public.py[3710] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-10-22 12:53:52.614 fun_UI_Public.py[3898] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-10-22 12:54:45.457 fun_UI_Public.py[3898] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-10-22 13:48:37.090 fun_UI_Public.py[2993] tdx_Classicbigbuysell -> Find Control Timeout: {AutomationId: '9032', ControlType: ButtonControl}
+2026-10-22 14:18:35.425 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 14:19:52.408 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 14:21:12.469 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 14:22:25.756 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 14:28:11.986 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 15:17:38.462 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 15:18:55.100 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 15:20:12.013 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 15:21:24.129 fun_UI_Public.py[4144] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 15:55:28.894 fun_UI_Public.py[4147] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:01:24.033 fun_UI_Public.py[4147] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:02:37.036 fun_UI_Public.py[4147] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:19:11.429 fun_UI_Public.py[4147] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:22:37.473 fun_UI_Public.py[4148] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:23:50.524 fun_UI_Public.py[4148] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:27:35.154 fun_UI_Public.py[4148] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-22 16:28:47.368 fun_UI_Public.py[4148] tdx_withdrawnew_gs -> Find Control Timeout: {Name: '撤 单', ControlType: ButtonControl}
+2026-10-26 15:05:42.853 fun_UI_Public.py[332] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2026-10-28 11:12:17.107 fun_UI_Public.py[332] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2026-10-28 11:14:22.617 fun_UI_Public.py[332] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2026-10-30 16:05:53.314 fun_UI_Public.py[332] tdx_buysell -> Find Control Timeout: {Name: '是', ControlType: ButtonControl}
+2026-11-03 13:35:04.613 fun_UI_Public.py[3516] tdx_gs_sh -> Find Control Timeout: {Name: '查询', ControlType: TreeItemControl}
+2026-11-03 13:38:45.384 fun_UI_Public.py[3717] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-11-03 13:39:47.395 fun_UI_Public.py[3717] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-11-03 13:40:42.339 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 13:41:34.164 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 13:42:28.675 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 13:43:23.038 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 13:44:17.446 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 13:45:11.734 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 13:46:59.798 fun_UI_Public.py[3518] tdx_gs_sh -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-11-03 13:47:00.244 fun_UI_Public.py[3563] tdx_gs_sh -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-11-03 13:47:00.713 fun_UI_Public.py[3563] tdx_gs_sh -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-11-03 13:47:01.160 fun_UI_Public.py[3563] tdx_gs_sh -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '上海债券固收交易', ControlType: TreeItemControl}
+2026-11-03 13:47:11.314 fun_UI_Public.py[3568] tdx_gs_sh -> Find Control Timeout: {Name: '被询价行情', ControlType: TabItemControl}
+2026-11-03 13:52:12.350 fun_UI_Public.py[3886] tdx_gs_sz -> Find Control Timeout: {Name: '是', ControlType: ListItemControl}
+2026-11-03 14:37:50.154 fun_UI_Public.py[3717] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-11-03 14:38:53.008 fun_UI_Public.py[3717] tdx_gs_sh -> Find Control Timeout: {AutomationId: '2022', ControlType: TextControl}
+2026-11-03 14:39:47.113 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 14:40:40.949 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 14:41:34.722 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 14:43:06.475 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-03 14:44:00.599 fun_UI_Public.py[3905] tdx_gs_sz -> Find Control Timeout: {AutomationId: '12005', ControlType: EditControl}
+2026-11-04 10:34:53.837 fun_UI_Public.py[403] tdx_flashbuysell -> Find Control Timeout: {Name: '五档即成剩撤', ControlType: ListItemControl}
+2026-11-04 11:31:07.483 fun_UI_Public.py[403] tdx_flashbuysell -> Find Control Timeout: {Name: '五档即成剩撤', ControlType: ListItemControl}
+2026-11-04 11:32:01.583 fun_UI_Public.py[405] tdx_flashbuysell -> Find Control Timeout: {Name: '五档即成转限价', ControlType: ListItemControl}
+2026-11-04 14:19:53.771 fun_UI_Public.py[3069] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-11-04 14:21:00.905 fun_UI_Public.py[3069] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-11-04 14:34:19.134 fun_UI_Public.py[3069] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-11-04 14:35:25.998 fun_UI_Public.py[3069] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-11-04 14:41:00.519 fun_UI_Public.py[3069] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-11-04 14:42:07.198 fun_UI_Public.py[3069] tdx_bigbuysell -> Find Control Timeout: {Name: '受限股份', ControlType: ListItemControl}
+2026-12-02 21:29:48.277 fun_UI_Public.py[1018] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-03 10:35:50.349 fun_UI_Public.py[1024] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-03 10:39:45.120 fun_UI_Public.py[1024] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-03 10:44:43.720 fun_UI_Public.py[1024] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-03 10:47:18.695 fun_UI_Public.py[1029] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-03 10:48:59.426 fun_UI_Public.py[1035] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-03 10:57:20.628 fun_UI_Public.py[1045] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-03 20:57:51.592 fun_UI_Public.py[1049] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-03 21:54:37.196 fun_UI_Public.py[1049] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-03 22:51:06.315 fun_UI_Public.py[1049] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-03 23:47:11.949 fun_UI_Public.py[1049] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-04 12:25:12.707 fun_UI_Public.py[1050] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-04 13:26:04.570 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-04 13:26:40.381 fun_UI_Public.py[1044] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 13:26:41.579 fun_UI_Public.py[1050] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-04 18:47:52.935 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-04 19:04:00.518 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:04:00.784 fun_UI_Public.py[1048] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-04 19:11:57.658 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-04 19:20:11.657 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-04 19:32:35.103 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:32:35.596 fun_UI_Public.py[1048] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-04 19:33:33.302 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:33:33.563 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:34:38.564 fun_UI_Public.py[1048] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-04 19:34:39.310 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:35:36.961 fun_UI_Public.py[1048] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-04 19:35:37.270 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:36:23.790 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-04 19:36:27.201 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-04 19:36:50.258 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-04 19:36:53.575 fun_UI_Public.py[1048] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-07 12:03:25.293 fun_UI_Public.py[1050] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-07 16:00:50.466 fun_UI_Public.py[1052] tdx_buysell_static -> Find Control Timeout: {AutomationId: '3032', Name: '卖出确认', ControlType: ButtonControl}
+2026-12-07 16:07:48.472 fun_UI_Public.py[1052] tdx_buysell_static -> Find Control Timeout: {AutomationId: '3032', Name: '卖出确认', ControlType: ButtonControl}
+2026-12-07 17:22:24.031 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-07 19:14:35.726 fun_UI_Public.py[1048] tdx_buysell_static -> Find Control Timeout: {AutomationId: '9032', Name: '同时买卖', ControlType: ButtonControl}
+2026-12-08 10:21:20.312 fun_UI_Public.py[1041] tdx_buysell_static -> Find Control Timeout: {AutomationId: '12006', ControlType: EditControl}
+2026-12-09 12:02:55.286 fun_UI_Public.py[1050] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-09 13:08:55.415 fun_UI_Public.py[1050] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-09 13:48:51.521 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销', ControlType: ListItemControl}
+2026-12-09 13:53:01.730 fun_UI_Public.py[1024] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销', ControlType: ListItemControl}
+2026-12-09 13:55:55.608 fun_UI_Public.py[1027] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销', ControlType: ListItemControl}
+2026-12-09 14:01:02.077 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销', ControlType: ListItemControl}
+2026-12-09 14:03:04.064 fun_UI_Public.py[1021] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销', ControlType: ListItemControl}
+2026-12-09 14:04:41.725 fun_UI_Public.py[1018] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销委托', ControlType: ListItemControl}
+2026-12-09 14:13:37.789 fun_UI_Public.py[1025] tdx_buysell_static -> Find Control Timeout: {Name: '五档即时成交剩余撤销', ControlType: ListItemControl}
+2026-12-09 14:47:13.543 fun_UI_Public.py[1054] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-09 15:00:49.553 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '即时成交剩余撤销委托', ControlType: ListItemControl}
+2026-12-09 15:48:36.507 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 16:03:19.213 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '五档即成剩撤', ControlType: ListItemControl}
+2026-12-09 16:09:26.963 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 16:10:28.473 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 16:20:35.655 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 16:21:32.298 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 16:31:43.363 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 17:19:44.578 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 17:36:20.929 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 17:47:21.270 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '全额成交或撤销委托', ControlType: ListItemControl}
+2026-12-09 17:52:07.731 fun_UI_Public.py[1020] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 17:57:59.871 fun_UI_Public.py[1021] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 18:02:34.731 fun_UI_Public.py[1022] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 19:47:46.247 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 19:48:52.290 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 19:58:52.886 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 19:59:48.974 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-09 21:58:30.547 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '全额成交或撤销委托', ControlType: ListItemControl}
+2026-12-09 22:01:20.895 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '即时成交剩余撤销委托', ControlType: ListItemControl}
+2026-12-09 22:48:29.144 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-10 11:31:23.484 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-10 13:10:04.853 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-10 13:14:37.506 fun_UI_Public.py[973] tdx_buysell_static -> Can not move cursor. TreeItemControl's BoundingRectangle is (0,0,0,0)[0x0]. SearchProperties: {Name: '特色委托', ControlType: TreeItemControl}
+2026-12-10 13:40:51.157 fun_UI_Public.py[1023] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-10 13:45:50.318 fun_UI_Public.py[1022] tdx_buysell_static -> Find Control Timeout: {Name: '限价委托', ControlType: ListItemControl}
+2026-12-10 16:41:05.770 fun_UI_Public.py[1056] tdx_buysell_static -> Find Control Timeout: {AutomationId: '2010', Name: '买入确认', ControlType: ButtonControl}
+2026-12-10 19:49:33.662 fun_UI_Public.py[1022] tdx_buysell_static -> Find Control Timeout: {Name: '对手方最优价格委托', ControlType: ListItemControl}
